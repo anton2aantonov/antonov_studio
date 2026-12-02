@@ -1,93 +1,109 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f8fa" />
-    <meta name="description" content="Antonov Studio: сайты, приложения, AI-инструменты и автоматизация бизнес-процессов. От анализа задачи до работающего цифрового решения." />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="ru_RU" />
-    <meta property="og:title" content="Antonov Studio — цифровые решения для понятных процессов" />
-    <meta property="og:description" content="Создаём сайты, приложения и AI-инструменты, помогаем упорядочить процессы и сократить ручную работу." />
-    <meta property="og:image" content="src/assets/anton-portrait.jpg" />
-    <title>Antonov Studio — цифровые продукты и автоматизация</title>
-    <link rel="icon" href="src/assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="src/assets/anton-portrait.webp" as="image" type="image/webp" />
-    <link rel="stylesheet" href="src/styles.css" />
-    <script src="src/main.js" type="module"></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header" id="top">
-      <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="Antonov Studio — на главную">
-          <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="brand-wordmark" data-brand>Antonov <strong>Studio</strong></span>
-        </a>
-        <nav class="desktop-nav" aria-label="Основная навигация">
-          <a href="#services">Услуги</a>
-          <a href="#approach">Подход</a>
-          <a href="#about">Об основателе</a>
-          <a href="#process">Как работаем</a>
-        </nav>
-        <a class="button button-small button-dark header-cta" href="#contacts">Обсудить проект</a>
-        <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
-      </div>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
-        <a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#about">Об основателе</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8fa" />
+  <meta name="description" content="Антон Антонов — цифровизация и автоматизация бизнес-процессов. Инженерное образование, опыт в промышленном B2B, диагностика, проектирование и разработка практических цифровых решений." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Antonov Studio — цифровые решения для бизнес-процессов" />
+  <meta property="og:description" content="От диагностики процессов и проверки гипотез до пилотного цифрового инструмента. Промышленный опыт, инженерный и продуктовый подход." />
+  <meta property="og:image" content="src/assets/anton-portrait.jpg" />
+  <title>Antonov Studio — цифровизация и автоматизация бизнес-процессов</title>
+  <link rel="icon" href="src/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="src/assets/anton-portrait.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="src/styles.css" />
+  <link rel="stylesheet" href="src/portfolio.css" />
+  <script src="src/main.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Antonov Studio — на главную"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-wordmark">Antonov <strong>Studio</strong></span></a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#expert">Экспертиза</a><a href="#services">Услуги</a><a href="#diagnosis">Диагностика</a><a href="#cases">Кейсы</a>
       </nav>
-    </header>
+      <a class="button button-small button-dark header-cta" href="#contacts">Обсудить задачу</a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="#expert">Экспертиза</a><a href="#services">Услуги</a><a href="#diagnosis">Диагностика</a><a href="#cases">Кейсы</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a>
+    </nav>
+  </header>
 
-    <main id="main">
-      <section class="hero section" aria-labelledby="hero-title">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-line"></span> ЦИФРОВЫЕ ПРОДУКТЫ И АВТОМАТИЗАЦИЯ</p>
-            <h1 id="hero-title">Превращаем сложные процессы в <em>понятные цифровые решения</em></h1>
-            <p class="hero-lead">Создаём сайты, приложения и AI-инструменты, автоматизируем рутинную работу и помогаем выстраивать системы, которые экономят время и упрощают управление задачами.</p>
-            <div class="hero-actions"><a class="button button-primary" href="#contacts">Обсудить проект</a><a class="button button-outline" href="#process">Как мы работаем</a></div>
-            <div class="hero-proof"><span class="proof-number">8+</span><span>лет опыта на стыке промышленности,<br /> управления проектами и цифровых продуктов</span></div>
-          </div>
-          <div class="hero-visual">
-            <div class="portrait-frame">
-              <picture><source srcset="src/assets/anton-portrait.webp" type="image/webp" /><img src="src/assets/anton-portrait.jpg" alt="Антон Антонов, основатель Antonov Studio" width="600" height="760" fetchpriority="high" /></picture>
-              <div class="portrait-label"><span class="label-dot"></span><span>Антон Антонов<br /><small>Основатель студии</small></span></div>
-            </div>
-            <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
-            <div class="floating-note" aria-hidden="true"><span class="note-icon">◎</span><span>ПРОЦЕСС<br /><strong>→ РЕШЕНИЕ</strong></span></div>
-          </div>
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ЦИФРОВИЗАЦИЯ БИЗНЕС-ПРОЦЕССОВ · ПРОМЫШЛЕННЫЙ B2B</p>
+        <h1 id="hero-title"><span class="hero-line">Упрощаю бизнес-процессы.</span><em class="hero-line">Создаю цифровые решения.</em></h1>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-lead">Помогаю компаниям находить узкие места, сокращать ручные операции и превращать разрозненные данные в инструменты для реальной работы.</p>
+          <p class="hero-subline">От диагностики и проектирования до разработки, тестирования и внедрения согласованного решения.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#contacts">Обсудить бизнес-процесс</a><a class="button button-outline" href="#cases">Посмотреть кейсы</a></div>
+          <div class="hero-proof"><span class="proof-number">8+</span><span>лет в промышленности, инженерных<br /> и коммерческих B2B-процессах</span></div>
         </div>
-        <div class="container hero-bottom"><span>АНАЛИЗ <b></b> ПРОЕКТИРОВАНИЕ <b></b> РАЗРАБОТКА</span><a href="#services">Листайте ниже <span aria-hidden="true">↓</span></a></div>
-      </section>
-
-      <section class="section services-section" id="services" aria-labelledby="services-title">
-        <div class="container">
-          <div class="section-intro"><div><p class="eyebrow">01 / НАПРАВЛЕНИЯ</p><h2 id="services-title">Чем мы можем <span>помочь</span></h2></div><p>Начинаем с задачи и контекста. Подбираем инструмент только после того, как понятен результат, который нужен вам.</p></div>
-          <div class="service-grid" id="service-grid"></div>
-          <div class="industry-strip"><div class="industry-icon" aria-hidden="true">⌘</div><div><strong>Отдельная экспертиза — промышленные процессы</strong><p>Документация, согласования, взаимодействие подразделений, контроль исполнения и потоки информации. Мы знаем, как устроена сложная B2B-среда, и помогаем переводить её задачи в цифровой продукт.</p></div><a href="#contacts">Обсудить задачу</a></div>
+        <div class="hero-visual">
+          <div class="portrait-frame"><picture><source srcset="src/assets/anton-portrait.webp" type="image/webp" /><img src="src/assets/anton-portrait.jpg" alt="Антон Антонов, основатель Antonov Studio" width="600" height="760" fetchpriority="high" /></picture><div class="portrait-label"><span class="label-dot"></span><span>Антон Антонов<br /><small>Основатель студии</small></span></div></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
         </div>
-      </section>
+      </div>
+      <div class="container hero-bottom"><span>ИНЖЕНЕРНАЯ БАЗА <b></b> ПРОМЫШЛЕННЫЙ ОПЫТ <b></b> ПРОДУКТОВЫЙ ПОДХОД</span><a href="#expert">Изучить экспертизу <span aria-hidden="true">↓</span></a></div>
+    </section>
 
-      <section class="section approach-section" id="approach" aria-labelledby="approach-title">
-        <div class="container">
-          <div class="section-intro inverse"><div><p class="eyebrow">02 / НАШ ПОДХОД</p><h2 id="approach-title">От разрозненных действий — <span>к работающей системе</span></h2></div><p>Сначала разбираемся, как движутся задачи и информация. Затем находим узкие места и собираем последовательное решение.</p></div>
-          <div class="approach-flow" aria-label="Этапы формирования цифрового решения"><div>Хаотичные<br />процессы</div><span></span><div>Анализ</div><span></span><div>Узкие<br />места</div><span></span><div>Проектирование</div><span></span><div>Автоматизация</div><span></span><div class="flow-result">Контролируемый<br />результат</div></div>
-          <div class="before-after"><div class="state-card state-before"><div class="state-head"><span class="state-mark">−</span><h3>Когда система не выстроена</h3></div><ul><li>Разрозненные таблицы и файлы</li><li>Повторяющиеся операции</li><li>Ручная передача данных</li><li>Непрозрачные статусы и риск ошибок</li></ul></div><div class="state-divider" aria-hidden="true">→</div><div class="state-card state-after"><div class="state-head"><span class="state-mark">✓</span><h3>Когда процессы связаны</h3></div><ul><li>Единая последовательность действий</li><li>Связанные цифровые инструменты</li><li>Автоматизированные операции</li><li>Понятные статусы и более прозрачное управление</li></ul></div></div>
+    <section class="section expert-section" id="expert" aria-labelledby="expert-title">
+      <div class="container">
+        <div class="section-intro"><div><p class="eyebrow">ЭКСПЕРТИЗА</p><h2 id="expert-title">Инженерная база и опыт <span>внутри промышленных процессов</span></h2></div><p>Работаю на стыке бизнес-задач, участников проекта и цифровой разработки. Мой опыт объединяет инженерную, проектную, коммерческую и продуктовую работу.</p></div>
+        <div class="expert-proof-grid">
+          <article class="proof-card"><span class="proof-card-label">БАКАЛАВРИАТ · 2015</span><h3>Самарский государственный технический университет</h3><p>Нефтегазовое дело, нефтетехнологический факультет. Основа для работы с промышленными системами и технической документацией.</p></article>
+          <article class="proof-card"><span class="proof-card-label">МАГИСТРАТУРА · 2017</span><h3>Российский государственный университет нефти и газа имени И. М. Губкина</h3><p>Нефтегазовое дело, факультет проектирования сооружения и эксплуатации систем трубопроводного транспорта.</p></article>
+          <article class="proof-card proof-card-accent"><span class="proof-card-label">ПРОДУКТОВОЕ ОБУЧЕНИЕ · 2026</span><h3>Product Management · Skillbox</h3><p>Профессиональное обучение по программе «Профессия Product Manager». Исследование пользователей, гипотезы, сценарии MVP и экономика продукта.</p></article>
         </div>
-      </section>
+        <div class="expert-path">
+          <div class="subsection-heading"><p class="eyebrow">ПРОФЕССИОНАЛЬНЫЙ ПУТЬ</p><h3>От инженерии и проектов — к продуктовым решениям</h3></div>
+          <aside class="expert-capability"><p class="eyebrow">КАК Я РАБОТАЮ</p><h3>Понимаю связи между подразделениями</h3><p>Работаю с требованиями заказчиков, инженерной документацией, закупками, поставщиками, сроками и коммерческими условиями. Это помогает находить задержки и потери информации на стыках функций.</p><div class="capability-list"><span>Требования и BPMN</span><span>Проекты и EPC</span><span>Экспедайтинг и логистика</span><span>Тендеры и КП</span><span>Product Discovery и CustDev</span><span>Прототипы и MVP</span></div></aside>
+        </div>
+        <div class="career-grid" id="career-grid"></div>
+        <div class="integration-map" aria-labelledby="integration-title"><div class="integration-copy"><p class="eyebrow">СИСТЕМНАЯ ИНТЕГРАЦИЯ</p><h3 id="integration-title">Перевожу потребности участников в понятные требования и действия</h3><p>Вокруг одного процесса работают разные роли. Если их данные и решения не связаны, появляются задержки и повторная работа.</p></div><div class="integration-visual"><div class="actor-grid" id="actor-grid" aria-label="Участники бизнес-процесса"></div></div></div>
+        <div class="product-path"><div><p class="eyebrow">ПРОДУКТОВЫЙ ПОДХОД</p><h3>От проблемы бизнеса — к проверенному цифровому инструменту</h3><p>Исследую пользователей, рынок и конкурентов; провожу Customer Development, формулирую и проверяю гипотезы. Проектирую сценарии и требования, прототип и MVP, затем оцениваю продуктовые метрики, бизнес-модель и экономику. ИИ помогает анализировать и создавать решение там, где это уместно.</p></div><ol aria-label="Последовательность продуктовой работы"><li>Исследование</li><li>Гипотеза</li><li>Сценарии</li><li>Прототип и MVP</li><li>Метрики и решение</li></ol></div>
+      </div>
+    </section>
 
-      <section class="section about-section" id="about" aria-labelledby="about-title">
-        <div class="container about-grid"><div class="about-aside"><p class="eyebrow">03 / ОБ ОСНОВАТЕЛЕ</p><div class="large-quote">«Хороший инструмент начинается с понимания реальной проблемы»</div><div class="about-line-art" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div><div class="about-main"><h2 id="about-title">Я — Антон Антонов.<br /><span>Соединяю бизнес, людей и технологии.</span></h2><p>Более восьми лет я работал в промышленных B2B-проектах, где результат зависит от множества участников, требований, документов и сроков. Моя работа находилась на пересечении инженерии, бизнеса и управления.</p><p>В проектах по промышленному оборудованию и корпоративной цифровизации я собирал потребности разных сторон, помогал согласовывать требования и превращать сложные задачи в последовательность действий.</p><p>Когда пришлось быстро осваивать новое направление климатического оборудования, особенно заметными стали ручной перенос информации и разрозненная документация. Я начал создавать инструменты для собственных рабочих задач. Так практический интерес к автоматизации вырос в продуктовый подход и работу с AI.</p><div class="company-experience" aria-label="Компании, в которых работал Антон Антонов"><p>Опыт работы в компаниях</p><ul><li>МОСГАЗ</li><li>Air Liquide</li><li>НИПИГАЗ</li><li>Евроклима Рус</li><li>MON Group</li></ul></div><div class="about-tags"><span>Промышленные B2B-проекты</span><span>Анализ процессов</span><span>Product Discovery</span><span>MVP и прототипирование</span></div><a class="text-link" href="#contacts">Обсудить вашу задачу</a></div></div>
-      </section>
+    <section class="section problems-section" id="problems" aria-labelledby="problems-title"><div class="container"><div class="section-intro inverse"><div><p class="eyebrow">ЗАДАЧИ БИЗНЕСА</p><h2 id="problems-title">Обычно проблема начинается <span>между системами и людьми</span></h2></div><p>Решение зависит от контекста компании. Ниже — типичные сигналы для диагностики, а не утверждения о конкретном бизнесе.</p></div><div class="problem-grid"><article><span>01</span><h3>Заявки и данные разрознены</h3><p>Обращения, файлы и статусы живут в разных каналах; повторный ввод замедляет работу.</p></article><article><span>02</span><h3>Согласования непрозрачны</h3><p>Неясно, кто отвечает за следующий шаг, какой документ актуален и где возникла задержка.</p></article><article><span>03</span><h3>Риски видны слишком поздно</h3><p>План, фактический статус и обязательства поставщика трудно сопоставить в одной картине.</p></article></div><a class="button button-outline button-on-dark" href="#diagnosis">Как проходит диагностика</a></div></section>
 
-      <section class="section process-section" id="process" aria-labelledby="process-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">04 / СОТРУДНИЧЕСТВО</p><h2 id="process-title">Как мы <span>работаем</span></h2></div><p>Каждый этап делает задачу яснее. Объём демонстрации, сроки и условия согласуем отдельно до начала разработки.</p></div><div class="roadmap-wrap"><div class="roadmap" id="roadmap"></div></div><div class="process-bottom"><p>Первичная консультация бесплатная. Дальнейший формат выбираем после знакомства с задачей.</p><a class="button button-primary" href="#contacts">Начать с разговора</a></div></div></section>
+    <section class="section services-section" id="services" aria-labelledby="services-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">УСЛУГИ</p><h2 id="services-title">От постановки проблемы <span>до инструмента</span></h2></div><p>Приоритет — промышленный B2B. Те же подходы применимы и в других отраслях, где есть сложные процессы, документы и несколько участников.</p></div><div class="service-grid service-grid-new" id="service-grid"></div><div class="service-note"><strong>Начать можно с малого.</strong><p>Не обязательно приходить с готовым техническим заданием. Сначала определим, где небольшое изменение даст проверяемую пользу.</p><a class="text-link" href="#contacts">Разобрать вашу задачу</a></div></div></section>
 
-      <section class="section formats-section" id="formats" aria-labelledby="formats-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">05 / ФОРМАТЫ</p><h2 id="formats-title">От первого разбора <span>до готового продукта</span></h2></div><p>Подберём формат под зрелость идеи и сложность задачи. Стоимость следующего этапа рассчитывается индивидуально.</p></div><div class="formats-grid" id="formats-grid"></div></div></section>
+    <section class="section diagnosis-section" id="diagnosis" aria-labelledby="diagnosis-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">ДИАГНОСТИКА БИЗНЕС-ПРОЦЕССОВ</p><h2 id="diagnosis-title">Сначала карта процесса. <span>Затем решение.</span></h2></div><p>Работаю и с компаниями, которые ещё не знают, что именно автоматизировать. Готовое ТЗ для первого разговора не требуется.</p></div><ol class="diagnostic-flow" id="diagnostic-flow" aria-label="Этапы диагностики и пилота"></ol><div class="diagnosis-conclusion"><p><strong>Результат первого этапа:</strong> согласованная карта текущего процесса, проверенные с командой гипотезы, варианты целевой модели и приоритет пилота. Объём исследования и разработки обсуждается отдельно.</p><a class="button button-primary" href="#contacts">Обсудить бизнес-процесс</a></div></div></section>
 
-      <section class="section contact-section" id="contacts" aria-labelledby="contacts-title"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">06 / КОНТАКТЫ</p><h2 id="contacts-title">Расскажите о своей задаче — <span>вместе найдём подходящее решение</span></h2><p>Можно прийти с подробным техническим заданием или с проблемой, которую пока трудно сформулировать. Начнём с короткого разговора.</p><div class="contact-links"><a href="https://t.me/anton_aantonov" target="_blank" rel="noopener noreferrer"><span>Telegram</span><strong>@anton_aantonov</strong></a><a href="https://wa.me/79175036659" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>+7 917 503-66-59</strong></a><a href="mailto:antonovwork94@mail.ru"><span>Email</span><strong>antonovwork94@mail.ru</strong></a><a href="tel:+79175036659"><span>Телефон</span><strong>+7 917 503-66-59</strong></a></div></div><div class="form-card"><div class="form-top"><span class="form-icon" aria-hidden="true">✳</span><div><h3>Коротко о проекте</h3><p>Подготовим письмо для отправки с вашего устройства.</p></div></div><form id="contact-form" novalidate><div class="field-row"><label>Ваше имя<input name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Как к вам обращаться" /></label><label>Контакт для ответа<input name="contact" type="text" required maxlength="120" placeholder="Email или мессенджер" /></label></div><label>Тип клиента<select name="clientType" required><option value="" disabled selected>Выберите вариант</option><option value="Бизнес">Бизнес</option><option value="Частный клиент">Частный клиент</option></select></label><label>О задаче<textarea name="message" rows="5" required minlength="15" maxlength="2000" placeholder="Какая задача стоит перед вами?"></textarea></label><label class="consent"><input name="consent" type="checkbox" required /><span>Согласен(-на) передать указанные данные для ответа на обращение. Письмо отправляется через моё почтовое приложение.</span></label><p class="form-error" id="form-error" role="alert" hidden></p><button class="button button-primary form-submit" type="submit">Подготовить письмо</button><p class="form-disclaimer">Форма не отправляет данные на сайт. После нажатия откроется почтовое приложение; отправку нужно подтвердить там.</p></form></div></div></section>
-    </main>
+    <section class="section cases-section" id="cases" aria-labelledby="cases-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">КЕЙСЫ И КОНЦЕПЦИИ</p><h2 id="cases-title">Промышленный опыт, диагностика <span>и продуктовая работа</span></h2></div><p>У каждого примера указан фактический статус. Предлагаемые решения и метрики для пилота не выдаются за внедрённые результаты.</p></div><div class="case-grid" id="case-grid"></div>
+      <article class="case-deep-dive" id="steel-case" aria-labelledby="steel-title"><div class="case-deep-head"><div><span class="case-status">ПРЕДВАРИТЕЛЬНАЯ ДИАГНОСТИКА И ПРОЕКТИРОВАНИЕ</span><h3 id="steel-title">Как может двигаться заказ поставщика металлопроката</h3></div><p>Обезличенная предварительная модель. Нажмите на этап, чтобы увидеть связанные вопросы для проверки. Это гипотезы, не установленное состояние компании.</p></div><div class="flow-label">01 / МОДЕЛЬ AS-IS</div><div class="steel-flow" id="steel-flow" aria-label="Предварительная модель пути заказа"></div><div class="flow-branch"><strong>После проверки наличия:</strong><span>товар в наличии → резерв и комплектация</span><span>нет в наличии → закупка или производство → поступление на склад</span></div><div class="stage-detail" id="steel-stage-detail" aria-live="polite"><strong>Выберите этап процесса</strong><p>Для каждого шага собраны возможные вопросы и цифровые решения.</p></div><div class="flow-label">02 / ГИПОТЕЗЫ ДЛЯ ПРОВЕРКИ</div><div class="hypothesis-wrap"><table class="hypothesis-table"><thead><tr><th scope="col">Функция</th><th scope="col">Потенциальная проблема</th><th scope="col">Возможное решение</th></tr></thead><tbody id="hypothesis-body"></tbody></table></div><div class="flow-label">03 / ВОЗМОЖНАЯ МОДЕЛЬ TO-BE</div><div class="module-groups" id="module-groups"></div><p class="case-caveat">Модули можно внедрять по отдельности и связывать постепенно. Решение о пилоте принимается после проверки гипотез с представителями бизнеса.</p></article>
+      <div class="case-secondary-grid">
+        <article class="case-detail-panel" id="euroclima-case">
+          <span class="case-status">ПРАКТИЧЕСКИЙ ОПЫТ В РАБОЧИХ ЗАДАЧАХ</span>
+          <h3>Euroclima: от документов к проверенному предложению</h3>
+          <p>Тендерная документация, опросные листы, предложения производителя и технические расчёты требовали систематизации. AI/LLM использовался в отдельных рабочих задачах; финальную проверку выполнял специалист.</p>
+          <ul class="workstream-list" aria-label="Направления работы"><li>Анализ тендеров</li><li>Опросные листы</li><li>Сверка требований</li><li>Технические предложения</li><li>Таблицы отклонений</li><li>Проверка комплектности</li><li>Спецификации</li><li>Коммерческие расчёты</li><li>Поиск документации</li><li>Инженерные данные</li><li>Визуализация оборудования</li></ul>
+          <ol class="mini-flow" id="euroclima-flow"></ol>
+          <p class="case-caveat">Возможное развитие — инструмент извлечения и сверки данных. Обезличенные примеры документов пока не опубликованы.</p>
+        </article>
+        <article class="case-detail-panel" id="vendorrisk-case">
+          <span class="case-status">ПРОДУКТОВАЯ КОНЦЕПЦИЯ · ПРОТОТИП · НАЧАТ MVP</span>
+          <h3>VendorRisk: контроль исполнения промышленных заказов</h3>
+          <p>Исследую проблему поставок и expediting: пользователей, роли, продуктовую гипотезу, модель данных, сценарии, ТЗ, UI/UX-прототип и состав MVP. В концепции прорабатываются контроль сроков и этапов, взаимодействие с поставщиками и ранние сигналы риска. Коммерческий спрос ещё требует проверки.</p>
+          <ol class="mini-flow" id="vendorrisk-flow"></ol>
+          <p class="case-caveat">Здесь нет заявлений о внедрениях, Product-Market Fit или достигнутых показателях. Макеты будут добавлены после проверки публичных материалов.</p>
+        </article>
+      </div>
+    </div></section>
 
-    <a class="floating-callback button button-primary" id="floating-callback" href="#contact-form" hidden>Заказать обратную связь</a>
-    <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-wordmark" data-brand>Antonov <strong>Studio</strong></span></a><span>Понятные решения для сложных задач.</span><a href="#top">Наверх ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Antonov Studio</span><span>Проект в стадии MVP · Русская версия</span></div></footer>
-  </body>
+    <section class="section process-section" id="process" aria-labelledby="process-title"><div class="container"><div class="section-intro"><div><p class="eyebrow">СОВМЕСТНАЯ РАБОТА</p><h2 id="process-title">Понятный путь <span>от разговора до пилота</span></h2></div><p>Состав работы, сроки и стоимость определяются после знакомства с задачей. ИИ применяю там, где он действительно улучшает процесс.</p></div><div class="working-grid"><article><span>01</span><h3>Разговор и рамка</h3><p>Уточняем цель, участников, ограничения и имеющиеся данные.</p></article><article><span>02</span><h3>Диагностика</h3><p>Карта процесса, проверка гипотез и приоритет узкого места.</p></article><article><span>03</span><h3>Пилот</h3><p>Согласуем небольшой сценарий, собираем инструмент и проверяем его с пользователями.</p></article><article><span>04</span><h3>Решение о развитии</h3><p>Сравниваем результат с выбранными метриками и решаем, что масштабировать.</p></article></div><div class="process-bottom"><p>Предложение о работе готовлю под конкретную ситуацию. Не навязываю комплексную цифровизацию, если задачу решает небольшой инструмент.</p><a class="button button-primary" href="#contacts">Обсудить автоматизацию</a></div></div></section>
+
+    <section class="section contact-section" id="contacts" aria-labelledby="contacts-title"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">КОНТАКТЫ</p><h2 id="contacts-title">Расскажите, где процесс <span>теряет время или ясность</span></h2><p>Можно прийти с подробным ТЗ или с проблемой, которую пока сложно сформулировать. Начнём с контекста и возможного первого шага.</p><div class="contact-links"><a href="https://t.me/anton_aantonov" target="_blank" rel="noopener noreferrer"><span>Telegram</span><strong>@anton_aantonov</strong></a><a href="https://wa.me/79175036659" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>+7 917 503-66-59</strong></a><a href="mailto:antonovwork94@mail.ru"><span>Email</span><strong>antonovwork94@mail.ru</strong></a><a href="tel:+79175036659"><span>Телефон</span><strong>+7 917 503-66-59</strong></a></div></div><div class="form-card"><div class="form-top"><span class="form-icon" aria-hidden="true">✳</span><div><h3>Коротко о задаче</h3><p>Подготовим письмо для отправки с вашего устройства.</p></div></div><form id="contact-form" novalidate><div class="field-row"><label>Ваше имя<input name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Как к вам обращаться" /></label><label>Контакт для ответа<input name="contact" type="text" required maxlength="120" placeholder="Email или мессенджер" /></label></div><label>Тип клиента<select name="clientType" required><option value="" disabled selected>Выберите вариант</option><option value="Компания">Компания</option><option value="Частный клиент">Частный клиент</option></select></label><label>О задаче<textarea name="message" rows="5" required minlength="15" maxlength="2000" placeholder="Что происходит сейчас и что хотелось бы улучшить?"></textarea></label><label class="consent"><input name="consent" type="checkbox" required /><span>Согласен(-на) передать указанные данные для ответа на обращение. Письмо отправляется через моё почтовое приложение.</span></label><p class="form-error" id="form-error" role="alert" hidden></p><button class="button button-primary form-submit" type="submit">Подготовить письмо</button><p class="form-disclaimer">Сайт не отправляет и не хранит данные формы. После нажатия откроется почтовое приложение; отправку нужно подтвердить там.</p></form></div></div></section>
+  </main>
+  <a class="floating-callback button button-primary" id="floating-callback" href="#contact-form" hidden>Заказать обратную связь</a>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-wordmark">Antonov <strong>Studio</strong></span></a><span>От понимания процесса к практическому решению.</span><a href="#top">Наверх ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Antonov Studio</span><span>Русская версия · Кейсы имеют разные статусы готовности</span></div></footer>
+</body>
 </html>
